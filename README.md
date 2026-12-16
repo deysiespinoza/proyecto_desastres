@@ -2,13 +2,14 @@
 
 Sistema multimodal para analizar y priorizar reportes de desastres naturales mediante imagen, series temporales, texto y audio.
 
-## Contenido
+## Versiones
 
-- `DISASTER_AI_v1.ipynb`: primera versión del notebook de entrenamiento y despliegue, organizado en 12 fases.
+- `DISASTER_AI_v1.ipynb`: primera versión del notebook de entrenamiento y despliegue.
+- `DISASTER_AI_v3.ipynb`: versión corregida para nuevo entrenamiento, con ajustes de evaluación, fusión y MLOps.
 
 ## Uso
 
-1. Abre `DISASTER_AI_v1.ipynb` en Google Colab.
+1. Abre la versión deseada en Google Colab.
 2. Selecciona una ejecución con GPU T4.
 3. Ejecuta las celdas en orden.
 4. Revisa las fuentes, licencias y requisitos de cada dataset antes de usar los resultados.
