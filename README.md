@@ -7,6 +7,10 @@ Sistema multimodal para analizar y priorizar reportes de desastres naturales med
 - `DISASTER_AI_v1.ipynb`: primera versión del notebook de entrenamiento y despliegue.
 - `DISASTER_AI_v3.ipynb`: versión corregida para nuevo entrenamiento, con ajustes de evaluación, fusión y MLOps.
 
+## Arquitectura y orquestación
+
+El flujo de recepción, análisis multimodal, fusión de evidencias y verificación humana está descrito en [`ORQUESTACION.md`](./ORQUESTACION.md).
+
 ## Uso
 
 1. Abre la versión deseada en Google Colab.
