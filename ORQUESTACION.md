@@ -1,6 +1,6 @@
 # Orquestación multimodal de DISASTER AI
 
-Este documento describe cómo el prototipo conecta la recepción de evidencias, el análisis por modalidad, la fusión de resultados y la verificación humana. La arquitectura sigue el diseño y los límites reportados en `DISASTER_AI_v3.ipynb`.
+Este documento describe cómo el prototipo conecta la recepción de evidencias, el análisis por modalidad, la fusión de resultados y la verificación humana. La arquitectura sigue el diseño y los límites reportados en [`DISASTER_AI_v3.ipynb`](./Notebooks/DISASTER_AI_v3.ipynb).
 
 ## Flujo general
 
@@ -66,5 +66,5 @@ La fusión se probó con escenarios funcionales diseñados. El informe no presen
 
 ## Referencias del proyecto
 
-- Notebook de entrenamiento y MLOps: [`DISASTER_AI_v3.ipynb`](./DISASTER_AI_v3.ipynb).
+- Notebook de entrenamiento y MLOps: [`DISASTER_AI_v3.ipynb`](./Notebooks/DISASTER_AI_v3.ipynb).
 - Informe: describe la arquitectura y el flujo de procesamiento en las figuras 1 y 2.
