@@ -11,6 +11,10 @@ Sistema multimodal para analizar y priorizar reportes de desastres naturales med
 
 El flujo de recepción, análisis multimodal, fusión de evidencias y verificación humana está descrito en [`ORQUESTACION.md`](./ORQUESTACION.md).
 
+## Aplicación SENTINEL
+
+El código fuente del prototipo SENTINEL se conserva como subproyecto en [`sentinel/`](./sentinel/). Sus instrucciones de instalación, configuración, límites y pruebas están en [`sentinel/sentinel_app/README.md`](./sentinel/sentinel_app/README.md). Los pesos de modelos no se incluyen; revisa las licencias indicadas antes de usar artefactos externos.
+
 ## Uso
 
 1. Abre la versión deseada en Google Colab.

@@ -1,0 +1,38 @@
+{
+  "model_name": "sentinel-vision-flood",
+  "version": "0.1.0",
+  "architecture": "efficientnet_b0",
+  "selected_variant": "02_EfficientNetB0_FineTuned",
+  "task": "binary_flood_classification",
+  "classes": [
+    "normal",
+    "flooded"
+  ],
+  "dataset": {
+    "name": "Flood10K",
+    "doi": "10.17632/4sgcd7zdsp.1",
+    "n_train": 8251,
+    "n_val": 1027,
+    "n_test": 1049
+  },
+  "test_metrics": {
+    "modelo": "02_EfficientNetB0_FineTuned",
+    "accuracy": 0.9704,
+    "f1_macro": 0.9704,
+    "f1_flooded": 0.9702,
+    "roc_auc": 0.9901
+  },
+  "calibration": {
+    "method": "temperature_scaling",
+    "temperature": 0.9927,
+    "ece_before": 0.0257,
+    "ece_after": 0.0243,
+    "brier_after": 0.0242
+  },
+  "limitations": [
+    "Prototipo académico de apoyo a la decisión; no emite alertas oficiales.",
+    "Entrenado en Flood10K (fuentes globales/redes sociales); requiere validación territorial continua en Junín.",
+    "Todo reporte generado inicia con verification_status='pending' hasta revisión humana."
+  ],
+  "generated_at": "2026-12-16T02:07:17"
+}

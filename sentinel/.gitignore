@@ -1,0 +1,32 @@
+# Entorno y secretos (NUNCA subir .env real ni llaves)
+.env
+sentinel_app/.env
+*.env.local
+
+# Entornos virtuales y caches Python
+.venv/
+sentinel_app/.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Artefactos pesados de modelos y datos de usuario (no incluir en commits)
+disaster_ai_models.zip
+disaster_ai_models/
+flood_detector/*.pt
+sentinel_app/artifacts/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos temporales y logs
+*.log
+tmp/
+sentinel_app/tmp/
